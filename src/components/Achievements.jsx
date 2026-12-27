@@ -153,7 +153,7 @@ const Achievements = () => {
         </motion.div>
 
         {/* Certification cards */}
-        <div className="mx-auto grid max-w-5xl grid-cols-1 items-start gap-6 md:grid-cols-2">
+        <div className="mx-auto grid max-w-5xl grid-cols-1 items-stretch gap-6 md:grid-cols-2">
           {certifications.map((certificate, index) => {
             const isSelected =
               selectedCertificate === certificate.id;
@@ -184,7 +184,7 @@ const Achievements = () => {
                   </div>
                 </div>
 
-                <p className="mt-5 text-sm leading-7 text-neutral-400">
+                <p className="mt-5 min-h-14 text-sm leading-7 text-neutral-400">
                   {certificate.description}
                 </p>
 
@@ -209,7 +209,7 @@ const Achievements = () => {
                     )
                   }
                   aria-expanded={isSelected}
-                  className="mt-5 flex w-full items-center justify-between rounded-lg border border-neutral-800 px-4 py-3 text-sm font-medium text-white transition hover:border-cyan-500 hover:text-cyan-300"
+                  className="mt-auto flex w-full items-center justify-between rounded-lg border border-neutral-800 px-4 py-3 text-sm font-medium text-white transition hover:border-cyan-500 hover:text-cyan-300"
                 >
                   <span>
                     {isSelected ? "Hide details" : "Certificate details"}
