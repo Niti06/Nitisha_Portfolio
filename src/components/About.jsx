@@ -6,6 +6,8 @@ import {
   FaLaptopCode,
   FaChartLine,
   FaDatabase,
+  FaGithub,
+  FaCodeBranch,
 } from "react-icons/fa6";
 import { motion, useReducedMotion } from "framer-motion";
 
@@ -129,10 +131,6 @@ const About = () => {
               <p className="mt-1 text-sm text-neutral-400">
                 Vellore Institute of Technology, Bhopal
               </p>
-
-              <span className="mt-3 inline-block rounded-full border border-neutral-800 px-3 py-1 text-sm text-neutral-300">
-                CGPA: 8.5/10
-              </span>
             </div>
 
             {/* Class 12 */}
