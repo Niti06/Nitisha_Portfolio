@@ -41,14 +41,15 @@ const Projects = () => {
                 delay: shouldReduceMotion ? 0 : index * 0.3,
                 ease: [0.22, 1, 0.36, 1],
               }}
-              className="group flex h-full flex-col overflow-hidden rounded-sm border border-neutral-800 bg-neutral-950 transition-all duration-300 hover:-translate-y-1 hover:border-[#c5a44d]/60"
+              className="group flex h-full flex-col overflow-hidden rounded-2xl border border-neutral-800 bg-neutral-950 transition-all duration-300 hover:-translate-y-1 hover:border-cyan-400/60"
             >
               {/* Project image */}
-              <div className="h-56 w-full shrink-0 overflow-hidden bg-neutral-900 sm:h-64">
+              <div className="aspect-video w-full shrink-0 overflow-hidden bg-neutral-900">
                 <img
-                  src={project.image}
+                  src={project.image || `https://opengraph.githubassets.com/1/Niti06/${project.repoName || "Niti06"}`}
                   alt={project.title}
                   loading="lazy"
+                    onError={(event) => { event.currentTarget.style.display = "none"; }}
                   className="h-full w-full object-cover object-center transition-transform duration-700 group-hover:scale-[1.03]"
                 />
               </div>
