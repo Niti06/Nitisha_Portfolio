@@ -16,8 +16,8 @@ import user1 from "../assets/profile-pictures/user1.jpg";
 export const NAVIGATION_LINKS = [
   { label: "About", href: "#about" },
   { label: "Projects", href: "#projects" },
-  { label: "Skills", href: "#skills" },
   { label: "Experience", href: "#experience" },
+  { label: "Skills", href: "#skills" },
   { label: "Achievements", href: "#award" },
   { label: "Contact", href: "#contact" },
 ];
@@ -42,71 +42,78 @@ export const PROJECTS = [
     subtitle:
       "Built a full-stack food delivery application using MongoDB, Express.js, React, Node.js, and Stripe. Implemented tokenized payments, JWT authentication, rate limiting, 15+ REST API endpoints, and database optimizations.",
     image: image3,
+      url: "https://github.com/Niti06",
   },
   {
     title: "GitDocs — AI Documentation Generator",
     subtitle:
       "Created an AI-powered documentation generator using Python, Flask, HTML, CSS, and Next.js. Used NLP and Abstract Syntax Tree analysis to extract code insights and generate structured technical documentation and blogs.",
     image: image2,
+      url: "https://github.com/Niti06/GIT-DOCS-",
+      live: "https://git-docs-s64v.vercel.app",
   },
   {
     title: "Personal Finance Tracker",
     subtitle:
       "Developed a MERN application for income tracking, expense categorization, and budget planning. Implemented JWT authentication, 20+ REST API endpoints, and interactive dashboards using Chart.js and D3.js.",
     image: image1,
+      url: "https://github.com/Niti06/Finance-Tracker",
   },
+    { title: "Foodolio", subtitle: "Explore the Foodolio JavaScript project on GitHub.", repoName: "Foodolio", url: "https://github.com/Niti06/Foodolio" },
+    { title: "Ethnus MERN", subtitle: "MERN learning and development repository.", repoName: "Ethnus_Mern", url: "https://github.com/Niti06/Ethnus_Mern" },
+    { title: "SaaS User Activation & Retention Analytics", subtitle: "SQL analysis of SaaS onboarding, activation and cohort retention.", repoName: "SaaS-Product-Activation-and-User-Retention-Analytics-", url: "https://github.com/Niti06/SaaS-Product-Activation-and-User-Retention-Analytics-" },
 ];
 
 export const SKILLS = [
   {
     icon: <SiCplusplus className="text-4xl lg:text-6xl text-white" />,
     name: "C++",
-    experience: "1+year",
+    experience: "Practical experience",
   },
   {
     icon: <FaPython className="text-4xl lg:text-6xl text-yellow-400" />,
     name: "Python",
-    experience: "1+year",
+    experience: "Practical experience",
   },
   {
     icon: <SiJavascript className="text-4xl lg:text-6xl text-yellow-300" />,
     name: "JavaScript",
-    experience: "1+year",
+    experience: "Practical experience",
   },
   {
     icon: <RiReactjsLine className="text-4xl lg:text-6xl text-cyan-400" />,
     name: "React.js",
-    experience: "1+year",
+    experience: "Practical experience",
   },
   {
     icon: <FaNodeJs className="text-4xl lg:text-6xl text-green-500" />,
     name: "Node.js & Express.js",
-    experience: "1+year",
+    experience: "Practical experience",
   },
   {
     icon: <SiMongodb className="text-4xl lg:text-6xl text-green-600" />,
     name: "MongoDB",
-    experience: "1+year",
+    experience: "Practical experience",
   },
   {
     icon: <BiLogoPostgresql className="text-4xl lg:text-6xl text-sky-500" />,
     name: "SQL",
-    experience: "1+year",
+    experience: "Practical experience",
   },
   {
     icon: <SiMysql className="text-4xl lg:text-6xl text-blue-400" />,
     name: "MySQL",
-    experience: "1+year",
+    experience: "Practical experience",
   },
   {
     icon: <TbBrandNextjs className="text-4xl lg:text-6xl text-white" />,
     name: "Next.js",
-    experience: "1+year",
+    experience: "Practical experience",
   },
   {
     icon: <VscGraph className="text-4xl lg:text-6xl text-blue-400" />,
     name: "Chart.js & D3.js",
-    experience: "1+year",
+    experience: "Practical experience",
   },
   // {
   //   icon: <SiMicrosoftpowerbi className="text-4xl lg:text-6xl text-yellow-400" />,
@@ -116,7 +123,7 @@ export const SKILLS = [
   {
     icon: <SiJavascript className="text-4xl lg:text-6xl text-green-400" />,
     name: "Microsoft Excel",
-    experience: "1+year",
+    experience: "Practical experience",
   },
 ];
 
@@ -139,7 +146,7 @@ export const TESTIMONIALS = [
 
 export const SOCIAL_MEDIA_LINKS = [
   {
-    href: "https://github.com/",
+    href: "https://github.com/Niti06",
     icon: <FaGithub fontSize={25} className="hover:opacity-80" />,
   },
   {
