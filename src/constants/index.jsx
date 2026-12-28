@@ -199,7 +199,7 @@ export const SOCIAL_MEDIA_LINKS = [
     icon: <FaGithub fontSize={25} className="hover:opacity-80" />,
   },
   {
-    href: "https://www.linkedin.com/",
+    href: "https://www.linkedin.com/in/nitisha-gaurh-3a6b33251/",
     icon: <FaLinkedin fontSize={25} className="hover:opacity-80" />,
   },
 ];
