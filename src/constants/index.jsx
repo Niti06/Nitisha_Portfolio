@@ -19,6 +19,8 @@ export const NAVIGATION_LINKS = [
   { label: "Experience", href: "#experience" },
   { label: "Skills", href: "#skills" },
   { label: "Achievements", href: "#award" },
+  { label: "Certifications", href: "#certifications" },
+  { label: "Testimonials", href: "#testimonials" },
   { label: "Contact", href: "#contact" },
 ];
 
