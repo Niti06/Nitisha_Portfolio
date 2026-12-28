@@ -28,8 +28,8 @@ function App() {
       <Projects />
       <Experience />
       <Skills />
-      <Testimonials />
       <Achievements />
+      <Testimonials />
       <Contact />
       <Footer/>
     </main>
