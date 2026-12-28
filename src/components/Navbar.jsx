@@ -43,7 +43,7 @@ const Navbar = () => {
                             <ul className="flex items-center gap-4">
                                 {NAVIGATION_LINKS.map((item,index) => (
                                     <li key = {index}>
-                                        <a className="text-sm hover:text-yellow-400" 
+                                        <a className="text-sm hover:text-cyan-400" 
                                         href = {item.href}
                                         onClick={(e) => handleLinkClick(e,item.href)}>
                                             {item.label}
