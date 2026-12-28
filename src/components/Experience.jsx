@@ -14,6 +14,12 @@ const technologies = [
   "CSS3",
   "Supabase",
   "PostgreSQL",
+  "CRUD Operations",
+  "Real-time Data Synchronization",
+  "Responsive Web Design",
+  "State Management",
+  "Database Integration",
+  "Performance Optimization",
 ];
 
 const responsibilities = [
