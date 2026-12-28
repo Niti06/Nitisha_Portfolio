@@ -138,10 +138,12 @@ const Achievements = () => {
         </div>
 
         {/* Certifications heading */}
-        <motion.div
-          {...revealProps()}
-          className="mb-12 mt-24 text-center"
-        >
+       <motion.div
+  id="certifications"
+  {...revealProps()}
+  className="mb-12 mt-24 text-center"
+>
+        
           <h2 className="text-3xl font-semibold text-white md:text-6xl">
             Certifications
           </h2>
