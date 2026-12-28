@@ -155,7 +155,8 @@ const Achievements = () => {
         </motion.div>
 
         {/* Certification cards */}
-        <div className="mx-auto grid max-w-5xl grid-cols-1 items-stretch gap-6 md:grid-cols-2">
+        <div className="mx-auto grid max-w-5xl grid-cols-1
+  auto-rows-fr items-stretch gap-6 md:grid-cols-2">
           {certifications.map((certificate, index) => {
             const isSelected =
               selectedCertificate === certificate.id;
@@ -164,7 +165,10 @@ const Achievements = () => {
               <motion.article
                 key={certificate.id}
                 {...revealProps(index * 0.2)}
-                className={`flex h-full flex-col rounded-2xl border border-neutral-800 border-t-2 ${certificate.accent} bg-neutral-950 p-6 transition duration-300 hover:border-neutral-600`}
+                className="flex h-full flex-col rounded-2xl
+  border border-neutral-800 border-t-2 border-t-cyan-400
+  bg-neutral-950 p-6 transition duration-300
+  hover:border-cyan-400/50"
               >
                 <div className="flex items-start gap-4">
                   <div className="flex h-14 w-14 shrink-0 items-center justify-center rounded-xl border border-neutral-800 bg-neutral-900 text-xl font-bold text-white">
@@ -176,7 +180,8 @@ const Achievements = () => {
                       {certificate.provider}
                     </p>
 
-                    <h3 className="mt-2 text-lg font-semibold leading-7 text-white">
+                   <h3 className="mt-2 min-h-[3.5rem] text-lg
+  font-semibold leading-7 text-white">
                       {certificate.title}
                     </h3>
 
