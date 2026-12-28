@@ -7,9 +7,6 @@ import { FaNodeJs, FaPython } from "react-icons/fa";
 import { BiLogoPostgresql } from "react-icons/bi";
 import { VscGraph } from "react-icons/vsc";
 
-import image1 from "../assets/project1.jpeg";
-import image2 from "../assets/project2.jpeg";
-import image3 from "../assets/project3.jpeg";
 
 import user1 from "../assets/profile-pictures/user1.jpg";
 
@@ -40,30 +37,80 @@ export const ABOUT = {
 
 export const PROJECTS = [
   {
-    title: "Tomato — Food Delivery Application",
+    title: "Foodolio — Food Delivery Application",
     subtitle:
-      "Built a full-stack food delivery application using MongoDB, Express.js, React, Node.js, and Stripe. Implemented tokenized payments, JWT authentication, rate limiting, 15+ REST API endpoints, and database optimizations.",
-    image: image3,
-      url: "https://github.com/Niti06",
+      "A full-stack food delivery platform with customer-facing, backend and admin applications.",
+    technologies: ["React.js", "Node.js", "Express.js", "MongoDB"],
+    repoName: "Foodolio",
+    url: "https://github.com/Niti06/Foodolio",
+    live: "https://foodolio.vercel.app",
   },
   {
     title: "GitDocs — AI Documentation Generator",
     subtitle:
-      "Created an AI-powered documentation generator using Python, Flask, HTML, CSS, and Next.js. Used NLP and Abstract Syntax Tree analysis to extract code insights and generate structured technical documentation and blogs.",
-    image: image2,
-      url: "https://github.com/Niti06/GIT-DOCS-",
-      live: "https://git-docs-s64v.vercel.app",
+      "AI-powered application that converts GitHub repositories into structured technical documentation using NLP and AST parsing.",
+    technologies: ["Python", "Flask", "Next.js", "NLP"],
+    repoName: "GIT-DOCS-",
+    url: "https://github.com/Niti06/GIT-DOCS-",
+    live: "https://git-docs-s64v.vercel.app",
   },
   {
     title: "Personal Finance Tracker",
     subtitle:
-      "Developed a MERN application for income tracking, expense categorization, and budget planning. Implemented JWT authentication, 20+ REST API endpoints, and interactive dashboards using Chart.js and D3.js.",
-    image: image1,
-      url: "https://github.com/Niti06/Finance-Tracker",
+      "A personal finance management application for tracking income, monitoring expenses and visualizing financial information.",
+    technologies: ["React.js", "Node.js", "MongoDB", "Chart.js"],
+    repoName: "Finance-Tracker",
+    url: "https://github.com/Niti06/Finance-Tracker",
+    live: "https://finance-tracker-seven-blue.vercel.app",
   },
-    { title: "Foodolio", subtitle: "Explore the Foodolio JavaScript project on GitHub.", repoName: "Foodolio", url: "https://github.com/Niti06/Foodolio" },
-    { title: "Ethnus MERN", subtitle: "MERN learning and development repository.", repoName: "Ethnus_Mern", url: "https://github.com/Niti06/Ethnus_Mern" },
-    { title: "SaaS User Activation & Retention Analytics", subtitle: "SQL analysis of SaaS onboarding, activation and cohort retention.", repoName: "SaaS-Product-Activation-and-User-Retention-Analytics-", url: "https://github.com/Niti06/SaaS-Product-Activation-and-User-Retention-Analytics-" },
+  {
+    title: "Visual Product Matcher",
+    subtitle:
+      "AI-powered visual search application that identifies similar products using uploaded images, similarity matching and advanced filters.",
+    technologies: ["React.js", "Express.js", "MongoDB", "Hugging Face"],
+    repoName: "Visual-Product-Matcher",
+    url: "https://github.com/Niti06/Visual-Product-Matcher",
+  },
+  {
+    title: "SaaS User Activation & Retention Analytics",
+    subtitle:
+      "Product analytics case study analyzing onboarding funnels, user activation, cohort retention and customer segmentation.",
+    technologies: ["SQL", "Excel", "Product Analytics"],
+    repoName: "SaaS-Product-Activation-and-User-Retention-Analytics-",
+    url: "https://github.com/Niti06/SaaS-Product-Activation-and-User-Retention-Analytics-",
+  },
+  {
+    title: "Sales Category Performance Analysis",
+    subtitle:
+      "Retail sales analytics project exploring customer behavior, product performance and business insights through interactive dashboards.",
+    technologies: ["Python", "SQL", "Excel", "Power BI"],
+    repoName: "Sales-Category-Performance-Analysis",
+    url: "https://github.com/Niti06/Sales-Category-Performance-Analysis",
+  },
+  {
+    title: "BFHL REST API",
+    subtitle:
+      "REST API that processes and categorizes input data with validation, calculations and structured JSON responses.",
+    technologies: ["Node.js", "Express.js", "REST API", "Vercel"],
+    repoName: "bhfl-api",
+    url: "https://github.com/Niti06/bhfl-api",
+  },
+  {
+    title: "Ethnus MERN",
+    subtitle:
+      "A collection of exercises and development tasks completed during the MERN full-stack training program.",
+    technologies: ["HTML", "CSS", "JavaScript", "MERN"],
+    repoName: "Ethnus_Mern",
+    url: "https://github.com/Niti06/Ethnus_Mern",
+  },
+  {
+    title: "Personal Portfolio Website",
+    subtitle:
+      "A responsive developer portfolio showcasing professional experience, projects, technical skills and achievements.",
+    technologies: ["React.js", "Vite", "Tailwind CSS", "Framer Motion"],
+    repoName: "Nitisha_Portfolio",
+    url: "https://github.com/Niti06/Nitisha_Portfolio",
+  },
 ];
 
 export const SKILLS = [
