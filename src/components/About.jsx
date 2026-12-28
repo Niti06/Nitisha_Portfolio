@@ -8,6 +8,7 @@ import {
   FaDatabase,
   FaGithub,
   FaCodeBranch,
+  FaLinkedin,
 } from "react-icons/fa6";
 import { motion, useReducedMotion } from "framer-motion";
 
